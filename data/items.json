@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 79.99,
+    "rating": 4.5,
+    "brand": "SoundMax"
+  },
+  {
+    "id": 2,
+    "name": "Gaming Mechanical Keyboard",
+    "category": "Computer Accessories",
+    "price": 129.5,
+    "rating": 4.8,
+    "brand": "KeyForge"
+  },
+  {
+    "id": 3,
+    "name": "Smart Water Bottle",
+    "category": "Lifestyle",
+    "price": 34.99,
+    "rating": 4.2,
+    "brand": "HydroSync"
+  },
+  {
+    "id": 4,
+    "name": "Portable Mini Projector",
+    "category": "Home Entertainment",
+    "price": 215,
+    "rating": 4.6,
+    "brand": "VisionLite"
+  },
+  {
+    "id": 5,
+    "name": "Fitness Tracker Watch",
+    "category": "Wearables",
+    "price": 59.99,
+    "rating": 4.1,
+    "brand": "FitPulse"
+  }
+]
